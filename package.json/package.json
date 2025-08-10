@@ -1,0 +1,22 @@
+{
+  "name": "task-manager",
+  "version": "1.0.0",
+  "description": "A simple task management application for Git/GitHub demonstration",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "test": "node tests/app.test.js",
+    "lint": "echo 'Running linter...'",
+    "build": "echo 'Building application...'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/task-manager.git"
+  },
+  "keywords": ["task", "manager", "git", "github", "demo"],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
